@@ -1,5 +1,13 @@
 # N1MM_timer
 
+> **Status (3 Dec 2026): not used at our station for CQ WW any more.** PingPong (v1.119 and later)
+> reads the N1MM log on its master PC and shows the CQ WW CW / SSB band status itself: countdowns,
+> band-change counts, warnings and a red frame on the lamps. So N1MM_timer is not started for CQ WW,
+> and `127.0.0.1:12063` was taken out of N1MM's Broadcast Data plan.
+> This repository is **kept** because N1MM_timer is still the only tool here with the
+> **CQ WW RTTY** and **CQ WPX** band-change rules, its own Stations / fault window, and the
+> check of a finished log or Cabrillo file (`--db`, `--check`). It still works as described below.
+
 Band-change watcher for multi-operator contest stations running **N1MM Logger+**.
 Run it on **one** PC. It follows the log N1MM has open on that PC (read-only) and
 the N1MM network traffic (UDP, port **12063** by default). It then:
